@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+</head>
+<body>
+    <div>
+
+        <div>
+            <form action="banco.php" method="post">
+                <h1>Cadastrar Usuários</h1>
+                <!--PRIMEIRO FORMULARIO: DADOS PESSOAIS-->
+                <fieldset>
+                    <legend><span>1</span>Dados pessoais</legend>
+
+                    <label for="">Nome:</label>
+                    <input type="text" name="nome" id="txtnome">
+
+                    <label for="">Email:</label>
+                    <input type="email" name="email" id="txtemail">
+
+                    <label for="txtsenha">Senha:</label>
+                    <input type="password" name="senha" id="txtsenha">
+
+                    <label for="txtsenhnaconfirma">Confirmar senha:</label>
+                    <input type="password" name="senhaconfirmar" id="txtsenha">
+
+                    <label for="">Idade:</label>
+                    <input type="radio" name="acima17" id="rboAcima17">
+                    <label for="rboAcima17">Acima 17</label><br>
+                    <input type="radio" name="abaixo17" id="rboAbaixo17">
+                    <label for="rboAbaixo17">Abaixo ou igual a 17</label>
+
+                    <!--SEGUNDO FORMULARIO: DADOS PERFIL-->
+                    <fieldset>
+                        <legend><span>2</span>Perfil</legend>
+                        <label for="txtdescricao">Descrição</label>
+                        <textarea name="descricao"></textarea>
+
+                        <label for="ddTrabalho">Perfil trabalho</label>
+                        <select name="trabalho" id="ddTrabalho">
+
+                        <optgroup label="Web">
+
+                            <option value="fronted_developer">Front-end developer</option>
+                            <option value="php_developer">PHP developer</option>
+                            <option value="React_developer">React developer</option>
+
+                        </optgroup>
+                        <optgroup label="Mobile">
+                            <option value="android_developer">Android developer</option>
+                            <option value="IOS_developer">IOS developer</option>
+                        </optgroup>
+                        <optgroup>
+                            <option value="Rede">
+                            <option value="Segurança">Segurança</option>
+                            <option value="Infra">Infra</option>
+                        </optgroup>
+                    </fieldset>
+                </fieldset>
+
+
+
+            </form>
+
+
+        </div>
+
+
+    </div>
